@@ -1,0 +1,13 @@
+<form [formGroup]="veiculoForm" (ngSubmit)="onSubmit()" class="flex flex-col w-[300px] bg-gray-400">
+
+    <label class="block text-sm/6 font-medium text-grey">Placa</label>
+    <input type="text" formControlName="placa">
+
+    <label>Modelo</label>
+    <input type="text" formControlName="modelo">
+
+    <label>Ano de Fabricação</label>
+    <input type="number" formControlName="anoFabricacao">
+
+    <button type="submit" class="p-5 bg-green-500">Salvar</button>
+</form>
